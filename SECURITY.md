@@ -6,7 +6,7 @@
 
 | Sürüm | Güvenlik Desteği |
 | :--- | :--- |
-| **1.0.x** | :x: |
+| **1.x.x** | :x: |
 | **0.x (Eski Sürümler)** | :x: |
 
 ---
