@@ -6,7 +6,7 @@
 
 | Sürüm | Güvenlik Desteği |
 | :--- | :--- |
-| **1.0.x** | :white_check_mark: |
+| **1.0.x** | :x: |
 | **0.x (Eski Sürümler)** | :x: |
 
 ---
